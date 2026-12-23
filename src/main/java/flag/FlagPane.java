@@ -54,7 +54,7 @@ public class FlagPane extends VBox {
         for (int i = 0; i < colors.length; i++) {
             Toggle selected = groups[i].getSelectedToggle();
             if (selected == null) {
-                result.setText("Выберите цвет для полосы: " + STRIPES[i].toLowerCase());
+                result.setText(STRIPES[i] + ": цвет не выбран");
                 return;
             }
             colors[i] = (FlagColor) selected.getUserData();
